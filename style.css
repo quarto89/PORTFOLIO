@@ -147,7 +147,7 @@ body {
 /* 📄 2. 개별 작품 상세 페이지 전용 컨테이너 (2단 그리드) */
 .work-detail-container {
   flex: 1;
-  padding: 80px 60px;
+  padding: 80px 80px;
   box-sizing: border-box;
   overflow-y: auto;
   height: 100vh;
@@ -156,14 +156,14 @@ body {
 .work-detail-grid {
   display: flex;
   gap: 80px;
-  max-width: 1300px;
+  max-width: 1200px;
   align-items: flex-start;
 }
 
 /* 작품 정보 영역 (텍스트) */
 .work-info {
   flex: 1;
-  max-width: 450px;
+  max-width: 420px;
 }
 
 .work-detail-header {
@@ -199,7 +199,7 @@ body {
 .work-media img,
 .work-media video {
   width: 100%;
-  max-width: 650px;
+  max-width: 600px;
   height: auto;
   display: block;
   border-radius: 4px;
@@ -211,9 +211,14 @@ body {
   flex: 1;
   padding: 80px 80px;
   box-sizing: border-box;
-  max-width: 900px;
   overflow-y: auto;
   height: 100vh;
+}
+
+/* 안쪽 내용물의 최대 너비만 제한 (스크롤바는 브라우저 맨 오른쪽 끝에 위치) */
+.about-section,
+.contact-box {
+  max-width: 800px;
 }
 
 .section-heading {
