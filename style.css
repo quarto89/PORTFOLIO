@@ -78,6 +78,13 @@ body {
   background-color: #1a1a1a;
 }
 
+/* 작품 카드 링크 초기화 */
+.work-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
 /* 이미지 박스 */
 .media-box {
   position: relative;
@@ -137,124 +144,60 @@ body {
   margin: 0;
 }
 
-/* 📄 About 및 Contact 페이지용 본문 컨테이너 여백 및 정렬 위치 설정 */
-.about-container,
-.contact-container {
-  flex: 1;
-  padding: 80px 80px;
-  box-sizing: border-box;
-  max-width: 900px;
-  overflow-y: auto;
-  height: auto;
+/* 📄 개별 작품 상세 페이지 컨테이너 */
+.work-detail-container {
+  max-width: 800px;
+  padding: 20px 0;
 }
 
-.section-heading {
-  font-size: 20px;
+.work-detail-header {
+  margin-bottom: 30px;
+}
+
+.work-detail-title {
+  font-size: 28px;
   font-weight: bold;
-  margin-bottom: 20px;
+  margin: 0 0 10px 0;
   letter-spacing: -0.5px;
-  color: #ffffff;
-  border-bottom: 1px solid #222222;
-  padding-bottom: 10px;
 }
 
-.about-section {
-  margin-bottom: 50px;
+.work-detail-meta {
+  color: #777777;
+  font-size: 15px;
+  margin: 0;
 }
 
-.about-text {
+.work-detail-description {
   font-size: 15px;
   line-height: 1.8;
   color: #cccccc;
-  margin: 0;
+  margin-bottom: 40px;
+  white-space: pre-line;
 }
 
-.history-list,
-.contact-links {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.history-list li {
-  font-size: 15px;
-  color: #cccccc;
-  margin-bottom: 16px;
+.work-detail-media {
   display: flex;
+  flex-direction: column;
   gap: 20px;
+  margin-bottom: 50px;
 }
 
-.history-list span {
-  color: #777777;
-  min-width: 50px;
+.work-detail-media img,
+.work-detail-media video {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
 }
 
-.history-list .en-text {
-  color: #777777;
-  font-size: 13px;
+.back-link {
   display: inline-block;
-  margin-top: 3px;
-}
-
-.contact-desc {
+  color: #888888;
+  text-decoration: none;
   font-size: 15px;
-  color: #cccccc;
-  margin-bottom: 30px;
-  line-height: 1.6;
-}
-
-.contact-links li {
-  font-size: 15px;
-  margin-bottom: 12px;
-  color: #cccccc;
-}
-
-.contact-links a {
-  color: #ffffff;
-  text-decoration: underline;
   transition: color 0.2s;
 }
 
-.contact-links a:hover {
-  color: #888888;
+.back-link:hover {
+  color: #ffffff;
 }
-
-/* 📱 모바일 기기 (768px 이하) */
-@media screen and (max-width: 768px) {
-  body {
-    flex-direction: column;
-    height: auto;
-    overflow: auto;
-  }
-
-  .sidebar {
-    width: 100%;
-    height: auto;
-    position: static;
-    padding: 40px 30px 20px 30px;
-    border-right: none;
-    border-bottom: 1px solid #222222;
-  }
-
-  .artist-bio {
-    margin-bottom: 15px;
-  }
-
-  /* 모바일에서는 다단 해제 후 1열 세로 정렬 */
-  .gallery-container {
-    column-count: 1;
-    padding: 30px 20px;
-    height: auto;
-    overflow-y: visible;
-  }
-
-  .work-card {
-    margin-bottom: 20px;
-  }
-
-  .about-container,
-  .contact-container {
-    padding: 40px 20px;
-  }
-}
-```[cite: 3, 4]
