@@ -144,10 +144,10 @@ body {
   margin: 0;
 }
 
-/* 📄 2. 개별 작품 상세 페이지 전용 컨테이너 (2단 그리드) */
+/* 📄 2. 개별 작품 상세 페이지 전용 컨테이너 (좌우 여백 균형 맞춤) */
 .work-detail-container {
   flex: 1;
-  padding: 80px 80px;
+  padding: 80px 100px; /* 오른쪽 패딩을 넉넉하게 주어 오른쪽 여백 확보 */
   box-sizing: border-box;
   overflow-y: auto;
   height: 100vh;
@@ -156,7 +156,7 @@ body {
 .work-detail-grid {
   display: flex;
   gap: 80px;
-  max-width: 1200px;
+  max-width: 1300px;
   align-items: flex-start;
 }
 
