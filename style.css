@@ -56,7 +56,7 @@ body {
   font-weight: bold;
 }
 
-/* 🌊 홈 갤러리 전체 컨테이너 (3열 세로 흐름 핀터레스트 스타일) */
+/* 🌊 1. 홈 갤러리 전용 컨테이너 (3열 핀터레스트 스타일) */
 .gallery-container {
   flex: 1;
   padding: 80px 60px;
@@ -144,10 +144,13 @@ body {
   margin: 0;
 }
 
-/* 📄 개별 작품 상세 페이지 2단 그리드 레이아웃 (상세 페이지 안의 gallery-container 재정의) */
-main.gallery-container:has(.work-detail-grid) {
-  column-count: auto; /* 3열 해제 */
-  display: block;
+/* 📄 2. 개별 작품 상세 페이지 전용 컨테이너 (2단 그리드) */
+.work-detail-container {
+  flex: 1;
+  padding: 80px 60px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  height: 100vh;
 }
 
 .work-detail-grid {
@@ -202,7 +205,7 @@ main.gallery-container:has(.work-detail-grid) {
   border-radius: 4px;
 }
 
-/* 📄 About 및 Contact 페이지용 본문 컨테이너 및 리스트 정렬 */
+/* 📄 3. About 및 Contact 페이지용 본문 컨테이너 */
 .about-container,
 .contact-container {
   flex: 1;
@@ -306,6 +309,7 @@ main.gallery-container:has(.work-detail-grid) {
   }
 
   .gallery-container,
+  .work-detail-container,
   .about-container,
   .contact-container {
     padding: 40px 20px;
