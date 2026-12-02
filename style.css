@@ -56,18 +56,15 @@ body {
   font-weight: bold;
 }
 
-/* 🌊 갤러리 전체 컨테이너 (3열 세로 흐름 핀터레스트 스타일) */
+/* 🌊 홈 갤러리 전체 컨테이너 (3열 세로 흐름 핀터레스트 스타일) */
 .gallery-container {
   flex: 1;
   padding: 80px 60px;
+  column-count: 3;
+  column-gap: 30px;
   box-sizing: border-box;
   overflow-y: auto;
   height: 100vh;
-}
-
-.gallery-container.home-grid {
-  column-count: 3;
-  column-gap: 30px;
 }
 
 /* 개별 작품 카드 */
@@ -147,7 +144,12 @@ body {
   margin: 0;
 }
 
-/* 📄 개별 작품 상세 페이지 2단 그리드 레이아웃 */
+/* 📄 개별 작품 상세 페이지 2단 그리드 레이아웃 (상세 페이지 안의 gallery-container 재정의) */
+main.gallery-container:has(.work-detail-grid) {
+  column-count: auto; /* 3열 해제 */
+  display: block;
+}
+
 .work-detail-grid {
   display: flex;
   gap: 80px;
@@ -200,7 +202,7 @@ body {
   border-radius: 4px;
 }
 
-/* 📄 About 및 Contact 페이지용 본문 컨테이너 */
+/* 📄 About 및 Contact 페이지용 본문 컨테이너 및 리스트 정렬 */
 .about-container,
 .contact-container {
   flex: 1;
@@ -208,7 +210,7 @@ body {
   box-sizing: border-box;
   max-width: 900px;
   overflow-y: auto;
-  height: auto;
+  height: 100vh;
 }
 
 .section-heading {
@@ -303,13 +305,15 @@ body {
     margin-bottom: 15px;
   }
 
-  .gallery-container {
-    padding: 30px 20px;
+  .gallery-container,
+  .about-container,
+  .contact-container {
+    padding: 40px 20px;
     height: auto;
     overflow-y: visible;
   }
 
-  .gallery-container.home-grid {
+  .gallery-container {
     column-count: 1;
   }
 
@@ -329,10 +333,4 @@ body {
   .work-media img {
     max-width: 100%;
   }
-
-  .about-container,
-  .contact-container {
-    padding: 40px 20px;
-  }
 }
-```[cite: 3]
