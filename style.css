@@ -155,7 +155,7 @@ body {
 
 .work-detail-grid {
   display: flex;
-  gap: 80px;
+  gap: 150px;
   max-width: 1300px;
   align-items: flex-start;
 }
