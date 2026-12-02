@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>서릿빛 - Frostlight</title>
+  <title>서릿빛 - Jung HyunJun</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- 왼쪽 고정 메뉴 영역 동일 유지 -->
+  <!-- 왼쪽 고정 메뉴 영역 -->
   <header class="sidebar">
     <div>
       <h1 class="artist-name">Jung HyunJun</h1>
@@ -16,27 +16,31 @@
     </div>
     
     <nav class="menu">
-      <a href="/" class="active">Home</a>
+      <a href="/">Home</a>
       <a href="about">About</a>
       <a href="contact">Contact</a>
     </nav>
   </header>
 
-  <!-- 오른쪽 작품 상세 영역 -->
-  <main class="gallery-container">
-    <div class="work-detail-container">
+  <!-- 오른쪽 작품 상세 영역 (2단 그리드 적용) -->
+  <main class="work-detail-container">
+    <div class="work-detail-grid">
       
-      <header class="work-detail-header">
-        <h2 class="work-detail-title">서릿빛</h2>
-        <p class="work-detail-meta">Kinetic Light Installation, 2024</p>
-      </header>
+      <!-- 왼쪽: 작품 정보 (제목, 설명) -->
+      <div class="work-info">
+        <header class="work-detail-header">
+          <h2 class="work-detail-title">서릿빛</h2>
+          <p class="work-detail-meta">Kinetic Light Installation, 2024</p>
+        </header>
 
-      <div class="work-detail-description">
-        여기에 작품 설명을 적습니다.
+        <div class="work-detail-description">
+          여기에 작품 설명을 적습니다.
+          줄바꿈을 하면 화면에도 그대로 반영됩니다.
+        </div>
       </div>
 
-      <!-- 사진 크기 조절용 클래스가 적용된 미디어 영역 -->
-      <div class="work-detail-media">
+      <!-- 오른쪽: 작품 사진 -->
+      <div class="work-media">
         <img src="assets/서릿빛_1_최종.jpg" alt="서릿빛">
       </div>
 
