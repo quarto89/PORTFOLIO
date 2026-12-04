@@ -177,14 +177,15 @@ body {
   max-width: 420px;
 }
 
+/* 상단 타이틀 부위 간격 제어 (0.2 비율 적용 영역) */
 .work-detail-header {
-  margin-bottom: 24px;
+  margin-bottom: 32px; /* 재료와 본문 사이의 간격 (0.5 느낌) */
 }
 
 .work-detail-title {
   font-size: 28px;
   font-weight: bold;
-  margin: 0 0 10px 0;
+  margin: 0 0 4px 0; /* 제목과 장르 사이 좁은 간격 */
   letter-spacing: -0.5px;
   color: #ffffff;
 }
@@ -192,14 +193,30 @@ body {
 .work-detail-meta {
   color: #777777;
   font-size: 15px;
+  margin: 0 0 6px 0; /* 장르와 재료 사이 좁은 간격 (0.2) */
+}
+
+.work-detail-spec {
+  color: #888888;
+  font-size: 14px;
+  line-height: 1.6;
   margin: 0;
 }
 
+/* 본문 및 전시 이력 영역 */
 .work-detail-description {
   font-size: 15px;
-  line-height: 1;
+  line-height: 1.8;
   color: #cccccc;
   white-space: pre-line;
+}
+
+.work-detail-description p {
+  margin: 0 0 24px 0; /* 문단 간격 (0.5 느낌) */
+}
+
+.work-detail-description p:last-child {
+  margin-bottom: 0;
 }
 
 /* 작품 사진 영역 */
@@ -226,7 +243,6 @@ body {
   height: 100vh;
 }
 
-/* 안쪽 내용물의 최대 너비만 제한 (스크롤바는 브라우저 맨 오른쪽 끝에 위치) */
 .about-section,
 .contact-box {
   max-width: 800px;
