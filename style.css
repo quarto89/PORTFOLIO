@@ -191,13 +191,13 @@ body {
 }
 
 .work-detail-meta {
-  color: #777777;
+  color: #888888;
   font-size: 15px;
   margin: 0 0 20px 0; /* 장르와 재료 사이 좁은 간격 (0.2) */
 }
 
 .work-detail-spec {
-  color: #888888;
+  color: #777777;
   font-size: 14px;
   line-height: 1;
   margin: 0;
