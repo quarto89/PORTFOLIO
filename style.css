@@ -193,7 +193,7 @@ body {
 .work-detail-meta {
   color: #777777;
   font-size: 15px;
-  margin: 0 0 6px 0; /* 장르와 재료 사이 좁은 간격 (0.2) */
+  margin: 0 0 10px 0; /* 장르와 재료 사이 좁은 간격 (0.2) */
 }
 
 .work-detail-spec {
